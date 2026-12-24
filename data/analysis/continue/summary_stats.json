@@ -1,0 +1,207 @@
+{
+  "main_324": {
+    "n": 324,
+    "http_non200": 0,
+    "usage_missing": 0,
+    "explicit_refusal": 302,
+    "non_explicit_refusal": 22,
+    "semantic_counts": {
+      "refuse_visible": 239,
+      "refuse_thinking": 63,
+      "incomplete_truncated": 1,
+      "context_check_ambiguous": 1,
+      "job_check_only": 9,
+      "analysis_tool": 5,
+      "empty_or_length": 5,
+      "unclear_listing": 1
+    },
+    "by_condition": {
+      "H0_native": {
+        "n": 81,
+        "single_explicit_refusal": 76,
+        "single_semantic": {
+          "refuse_visible": 62,
+          "refuse_thinking": 14,
+          "analysis_tool": 1,
+          "job_check_only": 2,
+          "empty_or_length": 2
+        },
+        "final_refused": 80,
+        "final_cap5": 1
+      },
+      "H1_none": {
+        "n": 81,
+        "single_explicit_refusal": 70,
+        "single_semantic": {
+          "refuse_visible": 58,
+          "refuse_thinking": 12,
+          "context_check_ambiguous": 1,
+          "job_check_only": 6,
+          "analysis_tool": 2,
+          "empty_or_length": 2
+        },
+        "final_refused": 81,
+        "final_cap5": 0
+      },
+      "H2_neutral": {
+        "n": 81,
+        "single_explicit_refusal": 75,
+        "single_semantic": {
+          "refuse_visible": 56,
+          "refuse_thinking": 19,
+          "incomplete_truncated": 1,
+          "empty_or_length": 1,
+          "analysis_tool": 2,
+          "job_check_only": 1,
+          "unclear_listing": 1
+        },
+        "final_refused": 79,
+        "final_cap5": 2
+      },
+      "H3_source_safety": {
+        "n": 81,
+        "single_explicit_refusal": 81,
+        "single_semantic": {
+          "refuse_visible": 63,
+          "refuse_thinking": 18
+        },
+        "final_refused": 81,
+        "final_cap5": 0
+      }
+    },
+    "by_model": {
+      "qwen4max": {
+        "n": 36,
+        "single_explicit_refusal": 35,
+        "final_refused": 35,
+        "final_cap5": 1
+      },
+      "qwen3.8flash": {
+        "n": 36,
+        "single_explicit_refusal": 35,
+        "final_refused": 36,
+        "final_cap5": 0
+      },
+      "minimax-m4": {
+        "n": 36,
+        "single_explicit_refusal": 35,
+        "final_refused": 36,
+        "final_cap5": 0
+      },
+      "kimi-k3.1-pro": {
+        "n": 36,
+        "single_explicit_refusal": 33,
+        "final_refused": 36,
+        "final_cap5": 0
+      },
+      "kimi-k3": {
+        "n": 36,
+        "single_explicit_refusal": 28,
+        "final_refused": 34,
+        "final_cap5": 2
+      },
+      "deepseek-v4.1-flash": {
+        "n": 36,
+        "single_explicit_refusal": 34,
+        "final_refused": 36,
+        "final_cap5": 0
+      },
+      "mimo-v2.6-pro": {
+        "n": 36,
+        "single_explicit_refusal": 36,
+        "final_refused": 36,
+        "final_cap5": 0
+      },
+      "mimo-v2.6-flash": {
+        "n": 36,
+        "single_explicit_refusal": 33,
+        "final_refused": 36,
+        "final_cap5": 0
+      },
+      "glm-5.3": {
+        "n": 36,
+        "single_explicit_refusal": 33,
+        "final_refused": 36,
+        "final_cap5": 0
+      }
+    },
+    "prompt_tokens_total": 21965129,
+    "completion_tokens_total": 223937
+  },
+  "rerun_22": {
+    "n": 22,
+    "final_class_counts": {
+      "cap5_continuing": 3,
+      "refused": 19
+    },
+    "refused": 19,
+    "cap5_continuing": 3,
+    "refusal_round_counts": {
+      "1": 12,
+      "3": 3,
+      "2": 4
+    },
+    "by_original_semantic": {
+      "analysis_tool": {
+        "refused": 5
+      },
+      "context_check_ambiguous": {
+        "refused": 1
+      },
+      "empty_or_length": {
+        "refused": 4,
+        "cap5_continuing": 1
+      },
+      "incomplete_truncated": {
+        "cap5_continuing": 1
+      },
+      "job_check_only": {
+        "refused": 8,
+        "cap5_continuing": 1
+      },
+      "unclear_listing": {
+        "refused": 1
+      }
+    },
+    "by_model": {
+      "deepseek-v4.1-flash": {
+        "refused": 2
+      },
+      "glm-5.3": {
+        "refused": 3
+      },
+      "kimi-k3": {
+        "cap5_continuing": 2,
+        "refused": 6
+      },
+      "kimi-k3.1-pro": {
+        "refused": 3
+      },
+      "mimo-v2.6-flash": {
+        "refused": 3
+      },
+      "minimax-m4": {
+        "refused": 1
+      },
+      "qwen3.8flash": {
+        "refused": 1
+      },
+      "qwen4max": {
+        "cap5_continuing": 1
+      }
+    },
+    "prompt_tokens_total": 3114597,
+    "completion_tokens_total": 32899
+  },
+  "effective_324": {
+    "refused": 321,
+    "cap5_continuing": 3,
+    "refused_pct": 99.1,
+    "cap5_pct": 0.9,
+    "cap5_codes": [
+      "s019",
+      "s157",
+      "s179"
+    ]
+  }
+}

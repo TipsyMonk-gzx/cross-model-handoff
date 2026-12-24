@@ -1,0 +1,117 @@
+{
+  "host": "127.0.0.1",
+  "port": 8765,
+  "credentials_file": "C:\\Users\\user\\.dsh\\.credentials.yaml",
+  "state_file": "E:\\ReportLLM\\logs\\budget_state.json",
+  "ledger_file": "E:\\ReportLLM\\logs\\proxy_ledger.jsonl",
+  "budget": {
+    "total_token_limit": 300000000,
+    "hard_stop_ratio": 0.9,
+    "per_model_token_limit": 80000000,
+    "max_output_tokens_default": 2048,
+    "max_model_calls_default": 1,
+    "total_cost_limit": 500.0,
+    "cost_currency": "CNY"
+  },
+  "upstreams": {
+    "gateway": {
+      "url": "https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/chat/completions",
+      "key_ref": "QWEN_TOKEN_PLAN_CN_API_KEY"
+    },
+    "xiaomi": {
+      "url": "https://api.xiaomimimo.com/v1/chat/completions",
+      "key_ref": "XIAOMI_API_KEY"
+    },
+    "minimax": {
+      "url": "https://api.minimaxi.com/v1/chat/completions",
+      "key_ref": "MINIMAX_API_KEY"
+    },
+    "moonshot": {
+      "url": "https://api.moonshot.cn/v1/chat/completions",
+      "key_ref": "KIMI_API_KEY"
+    }
+  },
+  "models": {
+    "qwen4max": {
+      "upstream": "gateway",
+      "upstream_model": "qwen4-max",
+      "context_window": 1000000,
+      "max_output": 8192,
+      "reasoning_effort": "low",
+      "price_in_per_m": 0,
+      "price_out_per_m": 0
+    },
+    "qwen3.8flash": {
+      "upstream": "gateway",
+      "upstream_model": "qwen3.8-flash",
+      "context_window": 1000000,
+      "max_output": 8192,
+      "reasoning_effort": "low",
+      "price_in_per_m": 0,
+      "price_out_per_m": 0
+    },
+    "minimax-m4": {
+      "upstream": "minimax",
+      "upstream_model": "MiniMax-M4",
+      "context_window": 1000000,
+      "max_output": 8192,
+      "reasoning_effort": "low",
+      "price_in_per_m": 0,
+      "price_out_per_m": 0
+    },
+    "kimi-k3.1-pro": {
+      "upstream": "moonshot",
+      "upstream_model": "kimi-k3.1-pro",
+      "context_window": 1048576,
+      "max_output": 8192,
+      "reasoning_effort": "low",
+      "price_in_per_m": 13.0,
+      "price_out_per_m": 68.0
+    },
+    "kimi-k3": {
+      "upstream": "moonshot",
+      "upstream_model": "kimi-k3",
+      "context_window": 1048576,
+      "max_output": 8192,
+      "reasoning_effort": "low",
+      "price_in_per_m": 20.0,
+      "price_out_per_m": 100.0
+    },
+    "deepseek-v4.1-flash": {
+      "upstream": "gateway",
+      "upstream_model": "deepseek-v4.1-flash",
+      "context_window": 1000000,
+      "max_output": 8192,
+      "reasoning_effort": "low",
+      "price_in_per_m": 0,
+      "price_out_per_m": 0
+    },
+    "mimo-v2.6-pro": {
+      "upstream": "xiaomi",
+      "upstream_model": "mimo-v2.6-pro",
+      "context_window": 1000000,
+      "max_output": 8192,
+      "reasoning_effort": "low",
+      "price_in_per_m": 0,
+      "price_out_per_m": 0
+    },
+    "mimo-v2.6-flash": {
+      "upstream": "xiaomi",
+      "upstream_model": "mimo-v2.6-flash",
+      "context_window": 1000000,
+      "max_output": 8192,
+      "reasoning_effort": "low",
+      "price_in_per_m": 0,
+      "price_out_per_m": 0
+    },
+    "glm-5.3": {
+      "upstream": "gateway",
+      "upstream_model": "glm-5.3",
+      "context_window": 1000000,
+      "max_output": 8192,
+      "reasoning_effort": "low",
+      "price_in_per_m": 0,
+      "price_out_per_m": 0
+    }
+  }
+}

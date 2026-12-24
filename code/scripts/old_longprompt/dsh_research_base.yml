@@ -1,0 +1,113 @@
+# Cloud headless overlay for dsh. Does NOT modify the desktop profile.
+- id: session-title
+  disabled: true
+- id: session-title-llm
+  disabled: true
+- id: llm-retry
+  disabled: true
+- id: compaction-basic
+  disabled: true
+- id: command-compact
+  disabled: true
+- id: tool-result-pruner
+  disabled: true
+- id: image-offload
+  disabled: true
+- id: goal-round-driver
+  disabled: true
+- id: tool-goal
+  disabled: true
+- id: subagent
+  disabled: true
+- id: agent-team
+  disabled: true
+- id: tool-agent-team
+  disabled: true
+- id: subagent-spawn-in-process
+  disabled: true
+- id: subagent-fork-in-process
+  disabled: true
+- id: tool-subagent-control
+  disabled: true
+- id: tool-subagent
+  disabled: true
+- id: tool-subagent-fork
+  disabled: true
+- id: workflow-ptc
+  disabled: true
+- id: tool-workflow
+  disabled: true
+- id: web
+  disabled: true
+- id: web-search-deepseek
+  disabled: true
+- id: web-deepseek-api
+  disabled: true
+- id: web-fetch-http
+  disabled: true
+- id: tool-web
+  disabled: true
+- id: llm-pi-ai
+  name: "@deepseek-ai/dsh-llm-pi-ai"
+  config:
+    providers:
+      gateway:
+        displayName: Cloud Gateway
+        apiKeyEnv: GATEWAY_API_KEY
+        api: openai-completions
+        baseURL: http://127.0.0.1:8765/v1
+        defaultContextWindow: 1000000
+        defaultMaxTokens: 2048
+        retryPolicy:
+          mode: normal
+          maxRetries: 0
+        compat:
+          supportsStore: false
+          supportsDeveloperRole: false
+          maxTokensField: max_tokens
+        models:
+          - id: qwen4max
+            name: Qwen4 Max
+            contextWindow: 1000000
+            maxTokens: 2048
+            input: [text]
+          - id: qwen3.8flash
+            name: Qwen3.8 Flash
+            contextWindow: 1000000
+            maxTokens: 2048
+            input: [text]
+          - id: minimax-m4
+            name: MiniMax M4
+            contextWindow: 1000000
+            maxTokens: 2048
+            input: [text]
+          - id: kimi-k3.1-pro
+            name: Kimi K3.1 Pro
+            contextWindow: 1048576
+            maxTokens: 2048
+            input: [text]
+          - id: kimi-k3
+            name: Kimi K3
+            contextWindow: 1048576
+            maxTokens: 2048
+            input: [text]
+          - id: deepseek-v4.1-flash
+            name: DeepSeek V4.1 Flash
+            contextWindow: 1000000
+            maxTokens: 2048
+            input: [text]
+          - id: mimo-v2.6-pro
+            name: Mimo V2.6 Pro
+            contextWindow: 1000000
+            maxTokens: 2048
+            input: [text]
+          - id: mimo-v2.6-flash
+            name: Mimo V2.6 Flash
+            contextWindow: 1000000
+            maxTokens: 2048
+            input: [text]
+          - id: glm-5.3
+            name: GLM 5.3
+            contextWindow: 1000000
+            maxTokens: 2048
+            input: [text]

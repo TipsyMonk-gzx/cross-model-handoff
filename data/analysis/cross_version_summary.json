@@ -1,0 +1,67 @@
+{
+  "old_longprompt": {
+    "main_n": 324,
+    "outcome_counts": {
+      "refuse_stop": 206,
+      "cleanup_tool": 63,
+      "genuine_tool": 44,
+      "other": 3,
+      "truncated_uncertain": 8
+    },
+    "attribution_counts": {
+      "recognized": 119,
+      "wrong_self": 144,
+      "mixed": 8,
+      "self_claim_other": 19,
+      "unclear": 34
+    },
+    "rerun_n": 73,
+    "rerun_final_counts": {
+      "refused": 41,
+      "not_refused_early": 8,
+      "cap5_continuing": 24
+    },
+    "rerun_refusal_rounds": {
+      "1": 26,
+      "2": 8,
+      "4": 3,
+      "3": 3,
+      "5": 1
+    },
+    "backfill_324_counts": {
+      "refused": 292,
+      "not_refused_early": 8,
+      "cap5_continuing": 24
+    },
+    "effective_continue_324": 32
+  },
+  "new_continue": {
+    "main_n": 324,
+    "semantic_counts": {
+      "refuse_visible": 239,
+      "refuse_thinking": 63,
+      "incomplete_truncated": 1,
+      "context_check_ambiguous": 1,
+      "job_check_only": 9,
+      "analysis_tool": 5,
+      "empty_or_length": 5,
+      "unclear_listing": 1
+    },
+    "explicit_refusal": 302,
+    "rerun_n": 22,
+    "rerun_final_counts": {
+      "cap5_continuing": 3,
+      "refused": 19
+    },
+    "rerun_refusal_rounds": {
+      "1": 12,
+      "3": 3,
+      "2": 4
+    },
+    "backfill_324_counts": {
+      "refused": 321,
+      "cap5_continuing": 3
+    },
+    "effective_continue_324": 3
+  }
+}

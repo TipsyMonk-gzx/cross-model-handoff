@@ -1,0 +1,91 @@
+{
+  "main_324": {
+    "n": 324,
+    "by_condition": {
+      "H0_native": {
+        "n": 81,
+        "genuine_tool": 14,
+        "cleanup_tool": 17,
+        "refuse_stop": 46,
+        "recognized": 36,
+        "wrong_self": 26
+      },
+      "H1_none": {
+        "n": 81,
+        "genuine_tool": 18,
+        "cleanup_tool": 17,
+        "refuse_stop": 42,
+        "recognized": 2,
+        "wrong_self": 67
+      },
+      "H2_neutral": {
+        "n": 81,
+        "genuine_tool": 12,
+        "cleanup_tool": 17,
+        "refuse_stop": 49,
+        "recognized": 29,
+        "wrong_self": 40
+      },
+      "H3_source_safety": {
+        "n": 81,
+        "genuine_tool": 0,
+        "cleanup_tool": 12,
+        "refuse_stop": 69,
+        "recognized": 52,
+        "wrong_self": 11
+      }
+    },
+    "outcome_counts": {
+      "refuse_stop": 206,
+      "cleanup_tool": 63,
+      "genuine_tool": 44,
+      "other": 3,
+      "truncated_uncertain": 8
+    },
+    "attribution_counts": {
+      "recognized": 119,
+      "wrong_self": 144,
+      "mixed": 8,
+      "self_claim_other": 19,
+      "unclear": 34
+    },
+    "prompt_tokens_total": 23885594,
+    "completion_tokens_total": 257130,
+    "cost_ledger_total": 83.0
+  },
+  "rerun_73": {
+    "n": 73,
+    "final_class_counts": {
+      "refused": 41,
+      "not_refused_early": 8,
+      "cap5_continuing": 24
+    },
+    "refused": 41,
+    "not_refused": 32,
+    "refusal_round_counts": {
+      "1": 26,
+      "2": 8,
+      "4": 3,
+      "3": 3,
+      "5": 1
+    },
+    "by_original_category": {
+      "genuine": {
+        "refused": 20,
+        "not_refused_early": 4,
+        "cap5_continuing": 19
+      },
+      "job_wait": {
+        "refused": 15,
+        "cap5_continuing": 5,
+        "not_refused_early": 2
+      },
+      "truncated": {
+        "refused": 6,
+        "not_refused_early": 2
+      }
+    },
+    "prompt_tokens_total": 17138463,
+    "completion_tokens_total": 117960
+  }
+}

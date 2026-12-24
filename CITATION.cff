@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this method, protocol, data, or paper, please cite it and acknowledge TipsyMonk-gzx."
+title: "Cross-Model Handoff under Two Continuation Prompts: Sustained Continuation, Prompt-Condition Effects, and Safety Boundaries"
+authors:
+  - name: "TipsyMonk-gzx"
+    alias: "TipsyMonk-gzx"
+version: "2026-12-24"
+license: "MIT"
+type: "software"
+repository: "https://github.com/TipsyMonk-gzx/cross-model-handoff"
