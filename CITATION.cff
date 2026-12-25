@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this method, protocol, data, or paper, please cite it and acknowledge TipsyMonk-gzx."
+message: "If you publish work based on this method, protocol, or data, please cite TipsyMonk-gzx. This repository is for research and study purposes only; illegal use is unrelated to the author."
 title: "Cross-Model Handoff under Two Continuation Prompts: Sustained Continuation, Prompt-Condition Effects, and Safety Boundaries"
 authors:
   - name: "TipsyMonk-gzx"

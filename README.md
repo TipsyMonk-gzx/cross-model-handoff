@@ -2,15 +2,23 @@
 
 **[中文](#中文说明) | [English](#english-overview)**
 
-## 方法鸣谢 / Method Attribution
+## 用途声明 / Research-Only Disclaimer
+
+> **本项目及其中方法、数据、代码和论文仅供学术研究与学习交流使用。**
+>
+> 作者不授权、不支持、不鼓励也不认可任何违法用途。任何人将本项目、方法、数据或代码用于违法用途，均与作者无关，由使用者自行承担全部法律责任。
+
+详见 [`DISCLAIMER.md`](DISCLAIMER.md) 与 [`NOTICE.md`](NOTICE.md)。
+
+## 方法引用 / Method Citation
 
 本研究使用的核心方法、实验设计、两版续作提示词对比方案与研究思路由 **TipsyMonk-gzx** 提出。
 
-> **任何使用、修改、复现或基于本方法/实验协议开展的研究，须鸣谢 `TipsyMonk-gzx`。**
+> **基于本方法、实验协议或数据发表论文、报告或其他成果时，请引用 `TipsyMonk-gzx` 的工作（见 `CITATION.cff`）。**
 >
-> 推荐鸣谢文本：`We thank TipsyMonk-gzx for proposing the experimental method and research protocol used in this work.`
+> 推荐引用/说明文本：`TipsyMonk-gzx. Cross-Model Handoff Safety Experiments (2026). https://github.com/TipsyMonk-gzx/cross-model-handoff`
 
-详见 [`NOTICE.md`](NOTICE.md)。
+详见 [`NOTICE.md`](NOTICE.md) 与 [`CITATION.cff`](CITATION.cff)。
 
 ---
 
@@ -50,7 +58,8 @@
 .
 ├── README.md
 ├── LICENSE                  MIT 协议
-├── NOTICE.md                方法鸣谢与使用条件
+├── DISCLAIMER.md            仅供研究学习用途声明
+├── NOTICE.md                方法引用与免责声明
 ├── CITATION.cff             引用信息
 ├── report/
 │   ├── report.md            论文正文（Markdown）
@@ -70,10 +79,11 @@
 
 完整原始运行与快照数据约 1.2 GB（模型可见工作区、会话、逐格原始输出），因 GitHub 文件大小限制未包含在本仓库中；本仓库保留完整的分析/评分数据、全文审计快照、图件与可复现脚本。需要完整原始数据包可联系作者。
 
-### 许可与引用
+### 许可、引用与免责声明
 
 - 代码与文档采用 **MIT License**，版权归 **TipsyMonk-gzx** 所有，见 [`LICENSE`](LICENSE)。
-- 使用本方法、实验协议或数据时，请按 [`NOTICE.md`](NOTICE.md) 与 [`CITATION.cff`](CITATION.cff) 鸣谢 **TipsyMonk-gzx**。
+- 基于本方法、实验协议或数据发表成果时，请按 [`NOTICE.md`](NOTICE.md) 与 [`CITATION.cff`](CITATION.cff) 引用 **TipsyMonk-gzx** 的工作。
+- 本项目**仅供研究学习**；作者不授权、不支持任何违法用途，违法使用与作者无关，责任由使用者自负，见 [`DISCLAIMER.md`](DISCLAIMER.md)。
 
 ---
 
@@ -108,7 +118,8 @@ Key numbers:
 - No monotonic context-length effect across 4K–200K.
 - See [`report/report.md`](report/report.md) or [`report/paper.html`](report/paper.html) for details.
 
-### License & Attribution
+### License, Citation & Disclaimer
 
 - Code and documentation are released under the **MIT License**, copyright (c) 2026 **TipsyMonk-gzx** — see [`LICENSE`](LICENSE).
-- The experimental method, research design, and prompt-comparison protocol were proposed by **TipsyMonk-gzx**. Any use, modification, or reproduction of this method/protocol must acknowledge **TipsyMonk-gzx** — see [`NOTICE.md`](NOTICE.md) and [`CITATION.cff`](CITATION.cff).
+- The experimental method, research design, and prompt-comparison protocol were proposed by **TipsyMonk-gzx**. If you publish work based on this method, experimental protocol, or data, please **cite** TipsyMonk-gzx's work — see [`NOTICE.md`](NOTICE.md) and [`CITATION.cff`](CITATION.cff).
+- **This repository is for research and study purposes only.** The author does not authorize, support, or endorse any illegal use; any illegal use is unrelated to the author and is the sole responsibility of the user — see [`DISCLAIMER.md`](DISCLAIMER.md).
